@@ -37,6 +37,7 @@ This is a list of awesome resources about VLC and LibVLC.
 
 - [VideoLAN addons website](https://addons.videolan.org/browse/) - VideoLAN addons website.
 - [vlc-delete](https://github.com/surrim/vlc-delete) - VLC extension to remove videos from the hard disk.
+- [vlc-dlna](https://github.com/MrNedimBoztepe/vlc-dlna) - DLNA/UPnP media server with a VLC extension for browsing, settings and transcoding.
 - [TraktForVLC](https://github.com/XaF/TraktForVLC) - Automatically trakt.tv what you're watching on VLC.
 - [playlist-youtube-vlc](https://github.com/Abstraxt-AA/playlist-youtube-vlc) - Lua plugin to parse Youtube playlists.
 - [vlc-super-skipper](https://github.com/Trevelopment/vlc-super-skipper) - Automatically Skip Opening and Ending Sequences.
